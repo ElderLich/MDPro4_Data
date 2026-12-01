@@ -3,20 +3,22 @@
   "source": {
     "name": "Neuron Card.sqlite",
     "sha256": "8c96d78503999913843fe2446961ce44e157c450268f86c056a80e315e89454a",
-    "installedCatalogSha256": "bec3ecf14128a8782209e3b3eee629e373e1498185f8905cf61fc6099e7979ae",
+    "installedCatalogSha256": "103523f527bd22760d25274bc583c8dac54c5db84b185f7e8cff2dd58b92e973",
     "table": "MstPack",
     "categoryTable": "MstPackClass",
     "categoryId": 1,
     "categoryLabels": {
       "en": "Booster Packs",
       "ja": "基本ブースターパック"
-    }
+    },
+    "rushSha256": "152a8dfbc1de9ee087aa83ba04b9e6e22a0fa7cca510ab35d9e837933a9a7f42"
   },
   "classification": {
     "OCG": "Japanese core booster category, excluding +1 bonus/assist/expansion products.",
     "TCG": "Original eleven TCG core IDs, then shared OCG core labels; earliest regular retail issue per label, excluding Premiere events.",
     "chronology": "Original Neuron regional sales dates; same-date ties use exact product ID.",
-    "customization": "Only the default track uses this list. Other mapped, dated products remain selectable."
+    "customization": "Only the default track uses this list. Other mapped, dated products remain selectable.",
+    "Rush Duel": "Japanese RushCard.sqlite core booster category by product ID and sales date."
   },
   "tracks": [
     {
@@ -244,6 +246,38 @@
         "neuron:en:2000001614000",
         "neuron:en:2000001657000",
         "neuron:en:2000001695000"
+      ]
+    },
+    {
+      "region": "Rush Duel",
+      "setIds": [
+        "rush:ja:1000100200000",
+        "rush:ja:1000100201000",
+        "rush:ja:1000100202000",
+        "rush:ja:1000100203000",
+        "rush:ja:1000100204000",
+        "rush:ja:1000100205000",
+        "rush:ja:1000100206000",
+        "rush:ja:1000100207000",
+        "rush:ja:1000100208000",
+        "rush:ja:1000100209000",
+        "rush:ja:1000100210000",
+        "rush:ja:1000100211000",
+        "rush:ja:1000100212000",
+        "rush:ja:1000100213000",
+        "rush:ja:1000100214000",
+        "rush:ja:1000100215000",
+        "rush:ja:1000100216000",
+        "rush:ja:1000100217000",
+        "rush:ja:1000100218000",
+        "rush:ja:1000100219000",
+        "rush:ja:1000100612000",
+        "rush:ja:1000100622000",
+        "rush:ja:1000100631000",
+        "rush:ja:1000100651000",
+        "rush:ja:1000100663000",
+        "rush:ja:1000100674000",
+        "rush:ja:1000100682000"
       ]
     }
   ]
