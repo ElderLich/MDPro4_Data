@@ -1024,6 +1024,18 @@
       "reasons": [],
       "commands": 54,
       "missingTextIds": []
+    },
+    "sr00820001": {
+      "ready": true,
+      "reasons": [],
+      "commands": 62,
+      "missingTextIds": []
+    },
+    "sr00820004": {
+      "ready": true,
+      "reasons": [],
+      "commands": 43,
+      "missingTextIds": []
     }
   },
   "tutorials": {
@@ -1453,12 +1465,8 @@
       "missingTextIds": []
     },
     "810003": {
-      "ready": false,
-      "reasons": [
-        "Original native tutorial initial state is not projected.",
-        "Original tutorial guide payload is not runtime-pinned.",
-        "Unsupported native tutorial view."
-      ],
+      "ready": true,
+      "reasons": [],
       "views": [
         1,
         2,
@@ -1475,7 +1483,7 @@
         26
       ],
       "rows": 44,
-      "hostSupported": false,
+      "hostSupported": true,
       "requiredFamilies": [
         "native-guide-core"
       ],
@@ -3305,6 +3313,39 @@
         "solo/theme/gate0080"
       ],
       "missingTextIds": []
+    },
+    "820002": {
+      "ready": true,
+      "reasons": [],
+      "views": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        13,
+        14,
+        16,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "rows": 55,
+      "hostSupported": true,
+      "requiredFamilies": [
+        "native-guide-core",
+        "protector-help"
+      ],
+      "pendingFamilies": [],
+      "acceptanceScope": "Source-pinned guide using accepted reusable native behavior families.",
+      "wholeChapterWinClaimed": false,
+      "helpLabels": [
+        "solo/theme/gate0082"
+      ],
+      "missingTextIds": []
     }
   },
   "duels": {
@@ -5121,8 +5162,62 @@
       "nativeSetupSha256": "6d275033bb11e5f3ee42cb3d806fcb7886fafa3c37407fa578c3002c44e9ca6e",
       "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
       "wholeChapterWinClaimed": false
+    },
+    "810004": {
+      "ready": true,
+      "reasons": [],
+      "nativeProjectionSupported": true,
+      "sourceSha256": "d66624491706df97ef3953626356f01ffd642816d1af22f5127ebe7111b05ed0",
+      "nativeSetupSha256": "00d2b476eac7404e7f1bcc50e75e652ff638013578996d495dd4091d97969698",
+      "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
+      "wholeChapterWinClaimed": false
+    },
+    "810007": {
+      "ready": true,
+      "reasons": [],
+      "nativeProjectionSupported": true,
+      "sourceSha256": "4db6ff685f1abdcf42a908b1c52be93bca245704a441f6545025095c73a9dbed",
+      "nativeSetupSha256": "246bab343afbfb9980d5c459e9786805352c7c8ae79e34609153f4d56b61413f",
+      "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
+      "wholeChapterWinClaimed": false
+    },
+    "810008": {
+      "ready": true,
+      "reasons": [],
+      "nativeProjectionSupported": true,
+      "sourceSha256": "73de5a17e9c76cb3afb804ea3db7cec36c7cca990818dbd4bda6e1094210388d",
+      "nativeSetupSha256": "7133219ecdb172e10a5c985f6933d7908de245fdc4e2c79ff13926cf7aeea0e8",
+      "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
+      "wholeChapterWinClaimed": false
+    },
+    "820003": {
+      "ready": true,
+      "reasons": [],
+      "nativeProjectionSupported": true,
+      "sourceSha256": "effa7d9aacf5ae961c0b269a2a3a1353338a335ab21137ffaeecb83860f146bf",
+      "nativeSetupSha256": "3c3153542dfb809bcf7a870213e60fda8ed076fa4a382b0679f534d05a21c8db",
+      "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
+      "wholeChapterWinClaimed": false
+    },
+    "820006": {
+      "ready": true,
+      "reasons": [],
+      "nativeProjectionSupported": true,
+      "sourceSha256": "a599b3d01103bf2a2d84b1b7f7190fab592dcb7c22586f493f710c3168680dec",
+      "nativeSetupSha256": "d7311a38f3cb8b04a5a8f4e3950c3b0788abcb593cd0d3d65ba88a78210eeee4",
+      "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
+      "wholeChapterWinClaimed": false
+    },
+    "820007": {
+      "ready": true,
+      "reasons": [],
+      "nativeProjectionSupported": true,
+      "sourceSha256": "8b9a733295ea2ceb15fc93109e83ea88729195b12baab8f020fcbe16324f5831",
+      "nativeSetupSha256": "899e390fdd94b4a012ec64c6bb2eccbc766c15b960535e6336efea3e1f9eae4d",
+      "acceptanceScope": "Pinned original setup using the reusable native ordinary-duel schema; individual chapter gameplay acceptance is recorded separately.",
+      "wholeChapterWinClaimed": false
     }
   },
-  "sourceManifestSha256": "3e752dcd96d5b56532b1e91e7f9b28f7a7bab79bbe2bf648db563d4d658df388",
+  "sourceManifestSha256": "409d43073be91bb91a3b8e9b46ce61f0add4f13ef462fa93c10be3b3d384caf5",
   "note": "Ready means supported data; runtime acceptance is recorded separately. Imported is not equivalent to full native-engine parity."
 }

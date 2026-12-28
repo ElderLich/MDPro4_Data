@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "sourceSnapshotSha256": "9e619f882dfdd300820d5247847941c1f417ab6d0fd87bdd3940788098c4870a",
+  "sourceSnapshotSha256": "604070404c647697cfb37bf0781be10225551d95b43608a6611dcb9c19dd3288",
   "sourceRevision": {
     "repository": "YgoMaster",
-    "soloGraphCommit": "0e2078237d46c2450f3a18697b8a756df256b8e9",
-    "soloGraphCommitDate": "2026-09-04",
+    "soloGraphCommit": "9b6b7fa07414e8cf6943e8f35d6b82c41571bfe8",
+    "soloGraphCommitDate": "2026-12-07",
     "captureVersions": "Per-file capturedAtUtc; capture game version is not supplied."
   },
   "categoryIds": {
@@ -14528,6 +14528,428 @@
           "playerDeck": "Decks/800006-Player.ydk",
           "opponentDeck": "Decks/800006-Opponent.ydk",
           "nativeDuelSetup": "Duels/InitialState800006.json",
+          "readinessRequirements": [
+            "existing-native-host-duel-route"
+          ]
+        }
+      ]
+    },
+    {
+      "nativeGateId": 81,
+      "id": "native-gate-81",
+      "priority": 66,
+      "parent_gate": 0,
+      "unlock_id": 1,
+      "view_gate": 1,
+      "clear_chapter": 810005,
+      "category": 1,
+      "open_date": 1790654400,
+      "isGroup": false,
+      "chapters": [
+        {
+          "nativeChapterId": 810001,
+          "missionId": "sr00810001",
+          "nodeType": "story",
+          "parent_chapter": 0,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 902,
+          "unlock_id": 0,
+          "begin_sn": "Sr00810001",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "nativeIntro": "Scenario/sr00810001.json",
+          "readinessRequirements": [
+            "native-scenario-command-and-resource-capability",
+            "native-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 810002,
+          "missionId": "sr00810002",
+          "nodeType": "story",
+          "parent_chapter": 810001,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 1140102,
+          "unlock_id": 0,
+          "begin_sn": "Sr00810002",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "nativeIntro": "Scenario/sr00810002.json",
+          "readinessRequirements": [
+            "native-scenario-command-and-resource-capability",
+            "native-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 810003,
+          "missionId": "native-810003",
+          "nodeType": "practice",
+          "parent_chapter": 810002,
+          "difficulty": 1,
+          "mydeck_set_id": 0,
+          "set_id": 1012083,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1205,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": true,
+          "nativeGuidance": {
+            "sourceKind": "installed-Windows-native-bundle",
+            "sourceBundle": "2cbf7227",
+            "sourceSha256": "2a06473a8c094ca3e298dd99842bd3969ddb7a36fd034a0f523a8d91cf0384c5",
+            "rows": 44,
+            "views": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              10,
+              13,
+              14,
+              16,
+              22,
+              23,
+              24,
+              26
+            ],
+            "effects": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "extendedFlags": [
+              "blockExtraDeckCommand",
+              "effectSelectionTarget"
+            ]
+          },
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/810003-Player.ydk",
+          "opponentDeck": "Decks/810003-Opponent.ydk",
+          "tutorialSetup": "Tutorial/InitialState810003.json",
+          "tutorialMessages": "Tutorial/DuelTutorialData810003.json",
+          "readinessRequirements": [
+            "native-guide-events-and-restrictions",
+            "captured-cpu-policy",
+            "capture-specific-initial-state",
+            "native-help-and-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 810004,
+          "missionId": "native-810004",
+          "nodeType": "duel",
+          "parent_chapter": 810003,
+          "difficulty": 3,
+          "mydeck_set_id": 1140102,
+          "set_id": 802,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1205,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/810004-Player.ydk",
+          "opponentDeck": "Decks/810004-Opponent.ydk",
+          "nativeDuelSetup": "Duels/InitialState810004.json",
+          "readinessRequirements": [
+            "existing-native-host-duel-route"
+          ]
+        },
+        {
+          "nativeChapterId": 810005,
+          "missionId": "sr00810005",
+          "nodeType": "story",
+          "parent_chapter": 810004,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 1012082,
+          "unlock_id": 0,
+          "begin_sn": "Sr00810005",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "nativeIntro": "Scenario/sr00810005.json",
+          "readinessRequirements": [
+            "native-scenario-command-and-resource-capability",
+            "native-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 810006,
+          "missionId": "native-810006",
+          "nodeType": "lock",
+          "parent_chapter": 810004,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 0,
+          "unlock_id": 12006,
+          "begin_sn": "",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "readinessRequirements": [
+            "explicit-local-unlock-policy"
+          ]
+        },
+        {
+          "nativeChapterId": 810007,
+          "missionId": "native-810007",
+          "nodeType": "duel",
+          "parent_chapter": 810006,
+          "difficulty": 4,
+          "mydeck_set_id": 1012084,
+          "set_id": 1012085,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1206,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/810007-Player.ydk",
+          "opponentDeck": "Decks/810007-Opponent.ydk",
+          "nativeDuelSetup": "Duels/InitialState810007.json",
+          "readinessRequirements": [
+            "existing-native-host-duel-route"
+          ]
+        },
+        {
+          "nativeChapterId": 810008,
+          "missionId": "native-810008",
+          "nodeType": "duel",
+          "parent_chapter": 810007,
+          "difficulty": 5,
+          "mydeck_set_id": 104,
+          "set_id": 1012081,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1207,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/810008-Player.ydk",
+          "opponentDeck": "Decks/810008-Opponent.ydk",
+          "nativeDuelSetup": "Duels/InitialState810008.json",
+          "readinessRequirements": [
+            "existing-native-host-duel-route"
+          ]
+        }
+      ]
+    },
+    {
+      "nativeGateId": 82,
+      "id": "native-gate-82",
+      "priority": 67,
+      "parent_gate": 0,
+      "unlock_id": 1,
+      "view_gate": 1,
+      "clear_chapter": 820004,
+      "category": 1,
+      "open_date": 1796358600,
+      "isGroup": false,
+      "chapters": [
+        {
+          "nativeChapterId": 820001,
+          "missionId": "sr00820001",
+          "nodeType": "story",
+          "parent_chapter": 0,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 1001,
+          "unlock_id": 0,
+          "begin_sn": "Sr00820001",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "nativeIntro": "Scenario/sr00820001.json",
+          "readinessRequirements": [
+            "native-scenario-command-and-resource-capability",
+            "native-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 820002,
+          "missionId": "native-820002",
+          "nodeType": "practice",
+          "parent_chapter": 820001,
+          "difficulty": 1,
+          "mydeck_set_id": 0,
+          "set_id": 1001,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1208,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": true,
+          "nativeGuidance": {
+            "sourceKind": "installed-Windows-native-bundle",
+            "sourceBundle": "1c183861",
+            "sourceSha256": "c1dd4e80157442e527af46dd10231cfa81beeab4670d58d6c609966afc7cb117",
+            "rows": 55,
+            "views": [
+              0,
+              1,
+              4,
+              5,
+              7,
+              13,
+              14,
+              16,
+              20,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "effects": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "extendedFlags": [
+              "blockExtraDeckCommand",
+              "effectSelectionTarget",
+              "locationTargetPosition",
+              "noTrueCancel",
+              "skipCardActivation"
+            ]
+          },
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/820002-Player.ydk",
+          "opponentDeck": "Decks/820002-Opponent.ydk",
+          "tutorialSetup": "Tutorial/InitialState820002.json",
+          "tutorialMessages": "Tutorial/DuelTutorialData820002.json",
+          "readinessRequirements": [
+            "native-guide-events-and-restrictions",
+            "captured-cpu-policy",
+            "capture-specific-initial-state",
+            "native-help-and-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 820003,
+          "missionId": "native-820003",
+          "nodeType": "duel",
+          "parent_chapter": 820002,
+          "difficulty": 3,
+          "mydeck_set_id": 1001,
+          "set_id": 1140102,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1208,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/820003-Player.ydk",
+          "opponentDeck": "Decks/820003-Opponent.ydk",
+          "nativeDuelSetup": "Duels/InitialState820003.json",
+          "readinessRequirements": [
+            "existing-native-host-duel-route"
+          ]
+        },
+        {
+          "nativeChapterId": 820004,
+          "missionId": "sr00820004",
+          "nodeType": "story",
+          "parent_chapter": 820003,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 1001,
+          "unlock_id": 0,
+          "begin_sn": "Sr00820004",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "nativeIntro": "Scenario/sr00820004.json",
+          "readinessRequirements": [
+            "native-scenario-command-and-resource-capability",
+            "native-localization"
+          ]
+        },
+        {
+          "nativeChapterId": 820005,
+          "missionId": "native-820005",
+          "nodeType": "lock",
+          "parent_chapter": 820003,
+          "difficulty": 0,
+          "mydeck_set_id": 0,
+          "set_id": 0,
+          "unlock_id": 11004,
+          "begin_sn": "",
+          "npc_id": 0,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "readinessRequirements": [
+            "explicit-local-unlock-policy"
+          ]
+        },
+        {
+          "nativeChapterId": 820006,
+          "missionId": "native-820006",
+          "nodeType": "duel",
+          "parent_chapter": 820005,
+          "difficulty": 4,
+          "mydeck_set_id": 1140102,
+          "set_id": 1012086,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1209,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/820006-Player.ydk",
+          "opponentDeck": "Decks/820006-Opponent.ydk",
+          "nativeDuelSetup": "Duels/InitialState820006.json",
+          "readinessRequirements": [
+            "existing-native-host-duel-route"
+          ]
+        },
+        {
+          "nativeChapterId": 820007,
+          "missionId": "native-820007",
+          "nodeType": "duel",
+          "parent_chapter": 820006,
+          "difficulty": 5,
+          "mydeck_set_id": 104,
+          "set_id": 1071041,
+          "unlock_id": 0,
+          "begin_sn": "",
+          "npc_id": 1210,
+          "vas_string_id": 0,
+          "anime": 0,
+          "hasNativeGuidance": false,
+          "playerDeckPolicy": "original-loaner",
+          "playerDeck": "Decks/820007-Player.ydk",
+          "opponentDeck": "Decks/820007-Opponent.ydk",
+          "nativeDuelSetup": "Duels/InitialState820007.json",
           "readinessRequirements": [
             "existing-native-host-duel-route"
           ]

@@ -125,6 +125,12 @@
       "dependencies": []
     },
     {
+      "bundleId": "0822f90b",
+      "assetName": "assets/resourcesassetbundle/help/gate/helpgate0082.prefab",
+      "sha256": "d3201a02b09f0523594e9c48e214fcb45f29d4c51b9e229c614683abdaa989b2",
+      "dependencies": []
+    },
+    {
       "bundleId": "09701fcc",
       "assetName": "assets/resourcesassetbundle/scenarios/gates/scenarioaseets/sr00570444.asset",
       "sha256": "faccc91477c70f5bdb42d1d92ae7f512a76a9dfa33d02c5766cbf8af2ff542ef",
@@ -393,6 +399,12 @@
       "dependencies": []
     },
     {
+      "bundleId": "1c183861",
+      "assetName": "assets/resourcesassetbundle/duel/scriptableobject/tutorial/dueltutorialdata820002.asset",
+      "sha256": "c1dd4e80157442e527af46dd10231cfa81beeab4670d58d6c609966afc7cb117",
+      "dependencies": []
+    },
+    {
       "bundleId": "1c360dfb",
       "assetName": "assets/resourcesassetbundle/scenarios/gates/scenarioaseets/sr00020006.asset",
       "sha256": "abb6ed8cb3f9697b0ad430e9cfb56ac93b5bfb392202f5d5284491493e822356",
@@ -408,6 +420,12 @@
       "bundleId": "1d900e31",
       "assetName": "assets/resourcesassetbundle/duel/scriptableobject/tutorial/dueltutorialdata530415.asset",
       "sha256": "7daadd0d92a875ee21d2a7319b9943867622cd2ec71ebd27910b06e14afe0cb3",
+      "dependencies": []
+    },
+    {
+      "bundleId": "1e6beeba",
+      "assetName": "assets/resourcesassetbundle/scenarios/gates/scenarioaseets/sr00820004.asset",
+      "sha256": "2bd4d799cfc651247233ba2992df0343eaca34a4572bf26a2e5a62367509e84c",
       "dependencies": []
     },
     {
@@ -1693,6 +1711,12 @@
       "dependencies": []
     },
     {
+      "bundleId": "6e011a35",
+      "assetName": "assets/resourcesassetbundle/scenarios/gates/scenarioaseets/sr00820001.asset",
+      "sha256": "ef4a15d9f92a31cc9416d0943360c82e936f6eb19c5a61d876ad05f9ea1d20e2",
+      "dependencies": []
+    },
+    {
       "bundleId": "6e0afe2e",
       "assetName": "assets/resourcesassetbundle/scenarios/gates/scenarioaseets/sr00370294.asset",
       "sha256": "337d341922aa04e0bb50cf9a5c514935595b03abf3729e7e7787de8b70db6c26",
@@ -2791,6 +2815,12 @@
       "dependencies": []
     },
     {
+      "bundleId": "b91ffca4",
+      "assetName": "assets/resourcesassetbundle/images/solo/backgrounds/tcg/background0082.png",
+      "sha256": "f25e0ac27bd5f05597010356258d70af2648feaccf523b0c8661d8b67f8af1c5",
+      "dependencies": []
+    },
+    {
       "bundleId": "b9244e8b",
       "assetName": "assets/resourcesassetbundle/help/gate/helpgate0048_11.prefab",
       "sha256": "e6da15b23d5b929f1195bdb46c45794a68f043c64e825591eb1784426e929cc6",
@@ -3395,7 +3425,7 @@
     {
       "bundleId": "e063e157",
       "assetName": "assets/resourcesassetbundle/help/helpmapping.json",
-      "sha256": "1a6f423013baa9d76a5af66e643df358e79f81711cd0d638014321c9f8473f50",
+      "sha256": "c743e721194137ddc5c80161c22ce4b4ee297251692928c312c251fc94867e55",
       "dependencies": []
     },
     {
@@ -3456,6 +3486,12 @@
       "bundleId": "e4515f7e",
       "assetName": "assets/resourcesassetbundle/scenarios/gates/scenarioaseets/sr00320256.asset",
       "sha256": "25b05096d152f44f80868ce16cb52c714149ee6671fb03ccddd30c931cb4f4be",
+      "dependencies": []
+    },
+    {
+      "bundleId": "e4fcc77d",
+      "assetName": "assets/resourcesassetbundle/help/mma/gate/mmagate0082.asset",
+      "sha256": "59d044cafd310085eb246f313f269769e748c7b457b17c4755fe5c096a9a6a9b",
       "dependencies": []
     },
     {
@@ -3843,9 +3879,9 @@
       "dependencies": []
     }
   ],
-  "scenarios": 160,
-  "tutorials": 92,
-  "helpDocuments": 69,
+  "scenarios": 162,
+  "tutorials": 93,
+  "helpDocuments": 70,
   "baseTutorialSources": [
     {
       "sourceKind": "2.8.0-base-player-asset",
@@ -3863,9 +3899,34 @@
       "sourceSha256": "5be13069c321d99559dbe816d917f07a3b53cee37bd7a55cacd29ddfa1955596"
     }
   ],
-  "scenarioCommands": 7313,
+  "scenarioCommands": 7418,
   "missingEnglishText": [
     "IDS_SCENARIOGATE0081_C0001_TXT_003",
     "IDS_SCENARIOGATE0081_C0001_TXT_010"
+  ],
+  "supplements": [
+    {
+      "nativeGateId": 82,
+      "sourceManifestSha256": "409d43073be91bb91a3b8e9b46ce61f0add4f13ef462fa93c10be3b3d384caf5",
+      "bundles": [
+        "0822f90b",
+        "1c183861",
+        "1e6beeba",
+        "6e011a35",
+        "b91ffca4",
+        "e4fcc77d"
+      ],
+      "sharedHelpMapping": {
+        "bundleId": "e063e157",
+        "previousSha256": "1a6f423013baa9d76a5af66e643df358e79f81711cd0d638014321c9f8473f50",
+        "sha256": "c743e721194137ddc5c80161c22ce4b4ee297251692928c312c251fc94867e55"
+      },
+      "addedCounts": {
+        "scenarios": 2,
+        "tutorials": 1,
+        "helpDocuments": 1,
+        "scenarioCommands": 105
+      }
+    }
   ]
 }

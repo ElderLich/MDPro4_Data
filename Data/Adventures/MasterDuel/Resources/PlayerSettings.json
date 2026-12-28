@@ -285,9 +285,33 @@
     }
   },
   {
-    "label": "DefaultTalkLipsyncSource",
+    "label": "LipsyncSource_Path",
+    "floatValues": [],
+    "stringValue": "Scenarios/Gates/SlotAnimSources/LipSync/#/{0}",
+    "valueType": 5,
+    "animationCurve": {
+      "m_Curve": [],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  },
+  {
+    "label": "LipsyncSource_TextDefault",
     "floatValues": [],
     "stringValue": "lsTextDefault",
+    "valueType": 5,
+    "animationCurve": {
+      "m_Curve": [],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  },
+  {
+    "label": "ShapeAnimSource_Path",
+    "floatValues": [],
+    "stringValue": "Scenarios/Gates/SlotAnimSources/ShapeAnim/{0}",
     "valueType": 5,
     "animationCurve": {
       "m_Curve": [],

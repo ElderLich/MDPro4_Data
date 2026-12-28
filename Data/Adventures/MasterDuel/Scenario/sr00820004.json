@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "nativeScenario": true,
+  "id": "sr00820004",
+  "sourceBundle": "1e6beeba",
+  "sourceSha256": "2bd4d799cfc651247233ba2992df0343eaca34a4572bf26a2e5a62367509e84c",
+  "resourceIndex": "../Resources/ExpandedIndex.json",
+  "commands": [
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 0,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820004_00",
+        "color": "#FFFFFFFF",
+        "pos": 1
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgMove",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 20,
+        "pos": 0,
+        "curve": "{\"k\":[\"{\\\"p\\\":[0.0,0.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\",\"{\\\"p\\\":[1.0,1.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\"]}",
+        "bg_keep_fadeout": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "BGM_SOLO_19",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "たくさん遊んでお腹もペコペコ。\nメルフィーたちのごはんの時間です。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_001",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "切り株の上には、\nおいしそうなフルーツがたくさん。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_002",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "もぐもぐもぐもぐ。\nフルーツをほおばるメルフィーたち。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_003",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ラビィはお気に入りの、\nイチゴをチョイス。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_004",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ポニィはお友達と\nさくらんぼを\nなかよく半分こ。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_005",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "大好きなフルーツを\nお腹いっぱい食べました。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_006",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820004_01",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "そこへ、みんなの“おかあさん”、\nメルフィー・マミィが、\nにこにこ、やってきました。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_007",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "手に持っているのは、\nはじめて見る\nふしぎなフルーツ。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_008",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "それはなんと\n魔法のフルーツ。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_009",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "食べるとひとつだけ、\n夢を叶えてくれるのです。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_010",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820004_02",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgZoom",
+      "option": {
+        "async": 2
+      },
+      "args": {
+        "duration": 0,
+        "zoom": 1.2,
+        "curve": "{\"k\":[\"{\\\"p\\\":[0.0,0.0,0.0,1.0,0.0,0.0],\\\"m\\\":0}\",\"{\\\"p\\\":[1.0,1.0,1.0,0.0,0.0,0.0],\\\"m\\\":0}\"]}",
+        "bg_keep_fadeout": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgZoom",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 10,
+        "zoom": 1,
+        "curve": "{\"k\":[\"{\\\"p\\\":[0.0,0.0,2.0,2.0,0.0,0.0],\\\"m\\\":0}\",\"{\\\"p\\\":[1.0,1.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\"]}",
+        "bg_keep_fadeout": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_HIKARI_03",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ふしぎなフルーツに、\nメルフィーたちは\nわくわく、どきどき。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_011",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "切り株の周りに、\nぞろぞろ集まってきました。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_012",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "みんな、いったい\n何をお願いするのでしょう。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_013",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820004_03",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "\"パピィは、\nもっと強くおおきくなりたい\"",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_014",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "\"ラッシィは、\nお空を飛んでみたい\"",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_015",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "\"ラビィは、\nおともだちがほしい\"",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_016",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "もぐもぐもぐ。\nそれぞれ夢を膨らませていきます。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_017",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "わっ！\nほら、みてください。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_018",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_EFFECT_22",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "ScreenFade",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 0.5,
+        "frmcolor": "",
+        "dstcolor": "#FFFFFFFF",
+        "target": 1
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 2
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820004_04",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "ScreenFade",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 5,
+        "frmcolor": "",
+        "dstcolor": "#FFFFFF00",
+        "target": 1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "おそろいのお耳に\nおそろいのしっぽ。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_019",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ラビィのお友達が\nこんなに増えました。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_020",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ふかふか雲の原っぱで、\nみんなでなかよく\nぐるぐる追いかけっこ。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_021",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "願いが叶って、\nラビィもとっても嬉しそう。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_022",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "たくさん遊んで、\nたくさん笑って――",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_023",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_EFFECT_19",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "ScreenFade",
+      "option": {
+        "async": 2
+      },
+      "args": {
+        "duration": 0.5,
+        "frmcolor": "",
+        "dstcolor": "#FFFFFFFF",
+        "target": 1
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 0,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820004_06",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "ScreenFade",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 5,
+        "frmcolor": "",
+        "dstcolor": "#FFFFFF00",
+        "target": 1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィーたちは\nすやすや\n楽しい夢の中。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_024",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "この夢が\nいつか本当に、\n叶いますように。",
+        "textId": "IDS_SCENARIOGATE0082_C0004_TXT_025",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundStop",
+      "option": {},
+      "args": {
+        "label": "BGM_SOLO_19",
+        "fade": 2
+      },
+      "ver": 0
+    }
+  ]
+}

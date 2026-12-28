@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "nativeScenario": true,
+  "id": "sr00820001",
+  "sourceBundle": "6e011a35",
+  "sourceSha256": "ef4a15d9f92a31cc9416d0943360c82e936f6eb19c5a61d876ad05f9ea1d20e2",
+  "resourceIndex": "../Resources/ExpandedIndex.json",
+  "commands": [
+    {
+      "command": "Title",
+      "option": {},
+      "args": {
+        "t": "わくわく森のメルフィーズ",
+        "titleId": "IDS_SCENARIOGATE0082_C0001_TITLE_001",
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820001_title",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 0,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820001_00",
+        "color": "#FFFFFFFF",
+        "pos": 8
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgPlayLabeledTimeline",
+      "option": {},
+      "args": {
+        "label": "label_1"
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "BGM_SOLO_19",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ここは、とってもかわいいメルフィーの森。\n愉快で楽しい森の仲間たちがあなたを待っています。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_001",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgPlayLabeledTimeline",
+      "option": {},
+      "args": {
+        "label": "label_2"
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_COMICAL_CUTE_01",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ピョンっと飛び出したお友達は、\nメルフィー・ラビィ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_002",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgPlayLabeledTimeline",
+      "option": {},
+      "args": {
+        "label": "label_3"
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ラビィはこの切り株がいちばんのお気に入り。\nいつも登ってまわりをきょろきょろ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_003",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィーの森には他にも\n個性豊かでかわいい動物たちがいっぱい。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_004",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgPlayLabeledTimeline",
+      "option": {},
+      "args": {
+        "label": "label_4"
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlayDetail",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_FC_04",
+        "vol": -2000,
+        "fade": -1,
+        "pan": -2000,
+        "pitch": -2000,
+        "delay": 0.5,
+        "ignoreSkip": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "切り株を見つけると\nついつい座りたくなっちゃうそこのあなた！",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_005",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgPlayLabeledTimeline",
+      "option": {},
+      "args": {
+        "label": "label_5"
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_COMICAL_CUTE_02",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "さぁ、ラビィといっしょに\nメルフィーのお友達を探しに行きましょう♪",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_006",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgPlayLabeledTimeline",
+      "option": {},
+      "args": {
+        "label": "label_6"
+      },
+      "ver": 0
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_COMICAL_CUTE_03",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "さっそく、\n森のお友達たちが\nお出迎えしてくれました。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_007",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ピンと立ったお耳と\nしっぽがトレードマーク。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_008",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "CardFadeIn",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "mrk": 15251,
+        "pos": 1,
+        "se1": "SE_SOLO_CUTE_CARD_01",
+        "mrk2": 0,
+        "pos2": 2,
+        "se2": "",
+        "mrk3": 0,
+        "pos3": 3,
+        "se3": "",
+        "mrk4": 0,
+        "pos4": 4,
+        "se4": ""
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィー・フェニィ",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_009",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ポカポカ陽気にあてられて、\nゴロゴロするのが日課。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_010",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "CardFadeIn",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "mrk": 0,
+        "pos": 1,
+        "se1": "SE_SOLO_CUTE_CARD_01",
+        "mrk2": 15252,
+        "pos2": 2,
+        "se2": "",
+        "mrk3": 0,
+        "pos3": 3,
+        "se3": "",
+        "mrk4": 0,
+        "pos4": 4,
+        "se4": ""
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィー・キャシィ",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_011",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "あっちこっち、\n元気いっぱい！\n走り回るの大好き。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_012",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "CardFadeIn",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "mrk": 0,
+        "pos": 1,
+        "se1": "SE_SOLO_CUTE_CARD_01",
+        "mrk2": 0,
+        "pos2": 2,
+        "se2": "",
+        "mrk3": 15254,
+        "pos3": 3,
+        "se3": "",
+        "mrk4": 0,
+        "pos4": 4,
+        "se4": ""
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィー・ポニィ",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_013",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "つぶらな瞳が\nとってもキュート。\nしっぽをふりふり。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_014",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "CardFadeIn",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "mrk": 0,
+        "pos": 1,
+        "se1": "SE_SOLO_CUTE_CARD_01",
+        "mrk2": 0,
+        "pos2": 2,
+        "se2": "",
+        "mrk3": 0,
+        "pos3": 3,
+        "se3": "",
+        "mrk4": 15253,
+        "pos4": 4,
+        "se4": ""
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィー・パピィ",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_015",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "おなかのベッドで\nスヤスヤお昼寝。\n仲良し家族。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_016",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_CUTE_CARD_01",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "CardSwap",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "mrk": 15251,
+        "dstmrk": 17424
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィー・ワラビィ",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_017",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "水の中がだーい得意。\nスイスイ泳ぐ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_018",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_CUTE_CARD_01",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "CardSwap",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "mrk": 15252,
+        "dstmrk": 17425
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "メルフィー・ラッシィ",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_019",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "みんな\nラビィの大切なお友達。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_020",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "切り株のまわりには、\nいつもたくさんのお友達が\n集まってきます。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_021",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "さて、\n今日は何をして\n遊ぶのでしょうか？",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_022",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "CardFadeOutAll",
+      "option": {
+        "async": 1
+      },
+      "args": {},
+      "ver": 0
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820001_01",
+        "color": "#FFFFFFFF",
+        "pos": 0
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgMove",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 5,
+        "pos": 1,
+        "curve": "{\"k\":[\"{\\\"p\\\":[0.0,0.0,2.0,2.0,0.0,0.0],\\\"m\\\":0}\",\"{\\\"p\\\":[1.0,1.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\"]}",
+        "bg_keep_fadeout": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ふわふわ雲で、\n追いかけっこ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_023",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "誰が一番早いかな？\nよ～いどん！で、\n競争です。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_024",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820001_02",
+        "color": "#FFFFFFFF",
+        "pos": 1
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgMove",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 15,
+        "pos": 0,
+        "curve": "{\"k\":[\"{\\\"p\\\":[0.0,0.0,2.0,2.0,0.0,0.0],\\\"m\\\":0}\",\"{\\\"p\\\":[1.0,1.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\"]}",
+        "bg_keep_fadeout": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "草むらでかくれんぼ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_025",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundPlay",
+      "option": {},
+      "args": {
+        "label": "SE_SOLO_COMICAL_LEAVES",
+        "vol": -1
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ガサガサ、ガサガサ、\nあわてて茂みに入る\nメルフィーたち。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_026",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "あらあら、\n隠れたつもりが\nおしりがまるみえ……。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_027",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "BgSet",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 1,
+        "path": "Scenarios/Gates/Gate082/Bg_Sr00820001_03",
+        "color": "#FFFFFFFF",
+        "pos": 0
+      },
+      "ver": 0
+    },
+    {
+      "command": "BgMove",
+      "option": {
+        "async": 1
+      },
+      "args": {
+        "duration": 15,
+        "pos": 1,
+        "curve": "{\"k\":[\"{\\\"p\\\":[0.0,0.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\",\"{\\\"p\\\":[1.0,1.0,0.0,0.0,0.0,0.0],\\\"m\\\":0}\"]}",
+        "bg_keep_fadeout": false
+      },
+      "ver": 0
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "だるまさんが\nころんだ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_028",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "コロコロコロと……、\nころんでしまった、パピィ。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_029",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ほかの子たちも、\n足がぷるぷる。\n今にも倒れそうです。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_030",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "ラビィはちょっぴり得意げに、\nお友達の名前を呼んでいきます。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_031",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "Text",
+      "option": {},
+      "args": {
+        "text": "いっぱい遊んで、\nとっても楽しそうな\nメルフィーたちでした。",
+        "textId": "IDS_SCENARIOGATE0082_C0001_TXT_032",
+        "chain_text": false,
+        "type": 0,
+        "pos": 0,
+        "autominsec": 0
+      }
+    },
+    {
+      "command": "SoundStop",
+      "option": {},
+      "args": {
+        "label": "BGM_SOLO_19",
+        "fade": 2
+      },
+      "ver": 0
+    }
+  ]
+}

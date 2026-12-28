@@ -9133,6 +9133,123 @@
       ],
       "thumbnail": "Artwork/gate0080.png",
       "trainingGroup": "challenges"
+    },
+    {
+      "id": "native-gate-82",
+      "nativeGateId": 82,
+      "nativeCategory": 1,
+      "parentNativeGateId": 0,
+      "nativePriority": 67,
+      "originalUnlockId": 1,
+      "missions": [
+        {
+          "id": "sr00820001",
+          "nativeChapterId": 820001,
+          "nodeType": "story",
+          "order": 1,
+          "originalParentChapterId": 0,
+          "originalUnlockId": 0,
+          "prerequisites": [],
+          "omittedPrerequisiteChapterIds": [],
+          "kind": "story",
+          "nativeIntro": "Scenario/sr00820001.json",
+          "ready": true
+        },
+        {
+          "id": "native-820002",
+          "nativeChapterId": 820002,
+          "nodeType": "practice",
+          "order": 2,
+          "originalParentChapterId": 820001,
+          "originalUnlockId": 0,
+          "prerequisites": [
+            "sr00820001"
+          ],
+          "omittedPrerequisiteChapterIds": [],
+          "opponentDeck": "Decks/820002-Opponent.ydk",
+          "nativeFirstPlayer": 0,
+          "playerDeck": "Decks/820002-Player.ydk",
+          "kind": "tutorial",
+          "tutorialSetup": "Tutorial/InitialState820002.json",
+          "tutorialMessages": "Tutorial/DuelTutorialData820002.json",
+          "ready": true
+        },
+        {
+          "id": "native-820003",
+          "nativeChapterId": 820003,
+          "nodeType": "duel",
+          "order": 3,
+          "originalParentChapterId": 820002,
+          "originalUnlockId": 0,
+          "prerequisites": [
+            "native-820002"
+          ],
+          "omittedPrerequisiteChapterIds": [],
+          "opponentDeck": "Decks/820003-Opponent.ydk",
+          "nativeFirstPlayer": 1,
+          "playerDeck": "Decks/820003-Player.ydk",
+          "kind": "duel",
+          "nativeDuelSetup": "Duels/InitialState820003.json",
+          "lifePoints": 8000,
+          "ready": true
+        },
+        {
+          "id": "sr00820004",
+          "nativeChapterId": 820004,
+          "nodeType": "goal",
+          "order": 4,
+          "originalParentChapterId": 820003,
+          "originalUnlockId": 0,
+          "prerequisites": [
+            "native-820003"
+          ],
+          "omittedPrerequisiteChapterIds": [],
+          "kind": "story",
+          "nativeIntro": "Scenario/sr00820004.json",
+          "ready": true
+        },
+        {
+          "id": "native-820006",
+          "nativeChapterId": 820006,
+          "nodeType": "duel",
+          "order": 5,
+          "originalParentChapterId": 820005,
+          "originalUnlockId": 0,
+          "prerequisites": [
+            "native-820003"
+          ],
+          "omittedPrerequisiteChapterIds": [
+            820005
+          ],
+          "opponentDeck": "Decks/820006-Opponent.ydk",
+          "nativeFirstPlayer": 1,
+          "playerDeck": "Decks/820006-Player.ydk",
+          "kind": "duel",
+          "nativeDuelSetup": "Duels/InitialState820006.json",
+          "lifePoints": 8000,
+          "ready": true
+        },
+        {
+          "id": "native-820007",
+          "nativeChapterId": 820007,
+          "nodeType": "duel",
+          "order": 6,
+          "originalParentChapterId": 820006,
+          "originalUnlockId": 0,
+          "prerequisites": [
+            "native-820006"
+          ],
+          "omittedPrerequisiteChapterIds": [],
+          "opponentDeck": "Decks/820007-Opponent.ydk",
+          "nativeFirstPlayer": 1,
+          "playerDeck": "Decks/820007-Player.ydk",
+          "kind": "duel",
+          "nativeDuelSetup": "Duels/InitialState820007.json",
+          "lifePoints": 8000,
+          "ready": true
+        }
+      ],
+      "thumbnail": "Artwork/gate0082.png"
     }
   ]
 }
